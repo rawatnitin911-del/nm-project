@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Friendship Question</title>
+
+<style>
+
+body{
+background:#f7cfd5;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+}
+
+.container{
+text-align:center;
+position:relative;
+width:400px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:20px;
+background:#ff4d6d;
+color:white;
+font-size:16px;
+margin:10px;
+cursor:pointer;
+}
+
+#result{
+display:none;
+text-align:center;
+margin-top:20px;
+}
+
+img{
+width:200px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- QUESTION PART -->
+<div class="container" id="question">
+
+<div class="tenor-gif-embed" data-postid="10164960744447419514" data-share-method="host" data-aspect-ratio="1.77" data-width="100%"></div>
+
+<h2> Can we be friends?</h2>
+
+<button id="yes">Yes</button>
+<button id="no">No</button>
+
+</div>
+
+<!-- RESULT PART -->
+<div id="result">
+
+<h1>I knew it ❤️</h1>
+
+<img src="https://media.tenor.com/yO21gfpez0kAAAAM/sharkcat-memecoin.gif">
+
+<img src="https://media.tenor.com/yO21gfpez0kAAAAM/sharkcat-memecoin.gif">
+
+</div>
+
+<script src="https://tenor.com/embed.js"></script>
+
+<script>
+
+const noBtn = document.getElementById("no");
+const yesBtn = document.getElementById("yes");
+const question = document.getElementById("question");
+const result = document.getElementById("result");
+
+noBtn.addEventListener("mouseover", function(){
+
+let x = Math.random()*300;
+let y = Math.random()*200;
+
+noBtn.style.position="absolute";
+noBtn.style.left = x+"px";
+noBtn.style.top = y+"px";
+
+});
+
+yesBtn.onclick = function(){
+
+question.style.display="none";
+result.style.display="block";
+
+};
+
+</script>
+
+</body>
+</html>
